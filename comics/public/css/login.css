@@ -1,0 +1,130 @@
+/* public/css/login.css */
+
+/* Body nền gradient, canh giữa màn hình */
+body {
+    background: linear-gradient(135deg, #6c5ce7, #a29bfe);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Card chính */
+.card {
+    background: #fff;
+    border-radius: 16px;
+    width: 100%;
+    max-width: 400px;
+    padding: 30px 25px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    position: relative;
+}
+
+/* Card tiêu đề */
+.card-title {
+    text-align: center;
+    font-weight: 700;
+    font-size: 1.8rem;
+    color: #333;
+    margin-bottom: 2rem;
+}
+
+/* Form-group để input đều nhau và cách đều */
+.mb-3 {
+    margin-bottom: 1.5rem;
+    position: relative;
+}
+
+/* Input style */
+/* Input style */
+.form-control {
+    width: 100%;
+    padding: 12px 40px 12px 12px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    transition: all 0.3s ease;
+    font-size: 1rem;
+    background-color: #f1f2f6;
+    box-sizing: border-box; /* đây mới là fix */
+}
+
+/* Input focus */
+.form-control:focus {
+    outline: none;
+    border-color: #6c5ce7;
+    box-shadow: 0 0 8px rgba(108,92,231,0.3);
+    background-color: #fff;
+}
+
+/* Icon bên trong input */
+.input-icon {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1.2rem;
+    color: #6c5ce7;
+}
+
+/* Button */
+.btn-primary {
+    background-color: #6c5ce7;
+    border: none;
+    border-radius: 10px;
+    padding: 12px;
+    font-weight: 600;
+    width: 100%;
+    transition: all 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #341f97;
+}
+
+/* Alert */
+.alert {
+    border-radius: 10px;
+    padding: 10px 15px;
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+}
+
+/* Links dưới form */
+.text-center a {
+    color: #6c5ce7;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color 0.3s;
+}
+
+.text-center a:hover {
+    color: #341f97;
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 575px) {
+    .card {
+        padding: 20px 15px;
+    }
+}
+
+.form-wrapper {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f4f6f9; /* màu nền nhẹ nhàng */
+}
+
+.form-container {
+    width: 100%;
+    max-width: 400px;
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+}

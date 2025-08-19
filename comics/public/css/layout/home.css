@@ -1,0 +1,21 @@
+*{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial}
+.sidebar{position:fixed;top:0;left:0;bottom:0;width:230px;background:#111827;color:#fff;padding:16px}
+.sidebar a{display:block;color:#e5e7eb;text-decoration:none;padding:10px;border-radius:8px}
+.sidebar a:hover{background:#374151}
+.header{position:fixed;left:230px;right:0;top:0;height:64px;background:#fff;border-bottom:1px solid #e5e7eb;display:flex;align-items:center;gap:16px;padding:0 16px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700}
+.logo img{height:40px}
+.search-box input{padding:8px 12px;min-width:280px;border:1px solid #e5e7eb;border-radius:8px}
+.user-menu{margin-left:auto;display:flex;gap:10px;align-items:center}
+.user-menu .btn{padding:8px 12px;border:1px solid #e5e7eb;border-radius:8px;text-decoration:none;color:#111827}
+.user-menu .btn:hover{background:#f3f4f6}
+.main-content{margin-left:230px;margin-top:64px}
+.banner{height:220px;background-size:cover;background-position:center}
+.content{padding:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:16px}
+.card{background:#fff;border:1px solid #e5e7eb;border-radius:12px;overflow:hidden;text-decoration:none;color:#111}
+.card img{width:100%;height:220px;object-fit:cover;display:block}
+.card .title{font-weight:600;padding:10px}
+.taglist{display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:0;list-style:none}
+.taglist a{display:inline-block;padding:8px 12px;background:#f3f4f6;border-radius:999px;color:#111827;text-decoration:none}
+.taglist a:hover{background:#e5e7eb}

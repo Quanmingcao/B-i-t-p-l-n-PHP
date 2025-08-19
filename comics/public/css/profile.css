@@ -1,0 +1,12 @@
+.profile-page { max-width:900px; margin: 8px auto; padding: 12px; background:#fff; border-radius:8px }
+.profile-page h2 { margin-bottom:12px }
+.form-row { margin-bottom:12px; display:flex; flex-direction:column }
+.form-row label { font-weight:600; margin-bottom:6px }
+.form-row input[type=text],
+.form-row input[type=email],
+.form-row input[type=password] { padding:8px; border-radius:6px; border:1px solid #ccc }
+.form-row button { padding:10px 14px; border-radius:8px; background:#2b7cff; color:#fff; border:none; cursor:pointer }
+.alert { padding:8px 12px; border-radius:6px; margin-bottom:10px }
+.alert-danger { background:#ffe6e6; color:#8a1f1f }
+.alert-success { background:#e6ffea; color:#116611 }
+.avatar-preview img { max-height:160px; }
